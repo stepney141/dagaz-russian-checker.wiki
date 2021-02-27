@@ -44,7 +44,7 @@ This is where all pieces capturing are carried over to the last phase.
 
 The description of the move to Dagaz is an array of actions of the following structure:
 
-0 - an array (usually of one element) of positions from which the movement begins (null for drop-moves like Go)
-1 - an array (usually of one element) on which the move ends (null for captures)
-2 - an array of pieces to be promoted (always not null)
-3 - move execution phase
+0. an array (usually of one element) of positions from which the movement begins (null for drop-moves like Go)
+1. an array (usually of one element) on which the move ends (null for captures)
+2. an array of pieces to be promoted (always not null)
+3. move execution phase
